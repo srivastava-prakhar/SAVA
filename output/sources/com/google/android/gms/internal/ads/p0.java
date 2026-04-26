@@ -1,0 +1,8 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract /* synthetic */ class p0 {
+    public static boolean a(zzsv zzsvVar, zzsu zzsuVar) {
+        return false;
+    }
+}

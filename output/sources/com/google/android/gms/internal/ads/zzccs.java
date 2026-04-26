@@ -1,0 +1,25 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes.dex */
+final class zzccs implements Runnable {
+    final /* synthetic */ zzccv zza;
+
+    public zzccs(zzccv zzccvVar) {
+        Objects.requireNonNull(zzccvVar);
+        this.zza = zzccvVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        zzccv zzccvVar = this.zza;
+        if (zzccvVar.zzt() != null) {
+            if (!zzccvVar.zzu()) {
+                zzccvVar.zzt().zzk();
+                zzccvVar.zzv(true);
+            }
+            zzccvVar.zzt().zzc();
+        }
+    }
+}

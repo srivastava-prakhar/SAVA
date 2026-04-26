@@ -1,0 +1,14 @@
+version: 3.0.1
+apkFileName: sample.apk
+sdkInfo:
+  minSdkVersion: 23
+doNotCompress:
+- arsc
+- png
+- so
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- res/HR
+- res/e1
+- res/f7
+- res/mC.binarypb

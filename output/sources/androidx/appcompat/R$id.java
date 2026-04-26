@@ -1,0 +1,86 @@
+package androidx.appcompat;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class R$id {
+    public static final int action_bar = 2131230799;
+    public static final int action_bar_activity_content = 2131230800;
+    public static final int action_bar_container = 2131230801;
+    public static final int action_bar_root = 2131230802;
+    public static final int action_bar_spinner = 2131230803;
+    public static final int action_bar_subtitle = 2131230804;
+    public static final int action_bar_title = 2131230805;
+    public static final int action_context_bar = 2131230807;
+    public static final int action_menu_divider = 2131230810;
+    public static final int action_menu_presenter = 2131230811;
+    public static final int action_mode_bar = 2131230812;
+    public static final int action_mode_bar_stub = 2131230813;
+    public static final int action_mode_close_button = 2131230814;
+    public static final int activity_chooser_view_content = 2131230817;
+    public static final int add = 2131230830;
+    public static final int alertTitle = 2131230835;
+    public static final int buttonPanel = 2131230903;
+    public static final int checkbox = 2131230917;
+    public static final int checked = 2131230918;
+    public static final int content = 2131230933;
+    public static final int contentPanel = 2131230934;
+    public static final int custom = 2131230942;
+    public static final int customPanel = 2131230943;
+    public static final int decor_content_parent = 2131230949;
+    public static final int default_activity_button = 2131230950;
+    public static final int edit_query = 2131230985;
+    public static final int expand_activities_button = 2131230996;
+    public static final int expanded_menu = 2131230997;
+    public static final int group_divider = 2131231058;
+    public static final int home = 2131231066;
+    public static final int icon = 2131231071;
+    public static final int image = 2131231079;
+    public static final int listMode = 2131231169;
+    public static final int list_item = 2131231170;
+    public static final int message = 2131231206;
+    public static final int multiply = 2131231238;
+    public static final int none = 2131231254;
+    public static final int normal = 2131231255;
+    public static final int off = 2131231260;
+    public static final int on = 2131231264;
+    public static final int parentPanel = 2131231289;
+    public static final int progress_circular = 2131231311;
+    public static final int progress_horizontal = 2131231312;
+    public static final int radio = 2131231314;
+    public static final int screen = 2131231343;
+    public static final int scrollIndicatorDown = 2131231345;
+    public static final int scrollIndicatorUp = 2131231346;
+    public static final int scrollView = 2131231347;
+    public static final int search_badge = 2131231349;
+    public static final int search_bar = 2131231350;
+    public static final int search_button = 2131231351;
+    public static final int search_close_btn = 2131231352;
+    public static final int search_edit_frame = 2131231353;
+    public static final int search_go_btn = 2131231354;
+    public static final int search_mag_icon = 2131231355;
+    public static final int search_plate = 2131231356;
+    public static final int search_src_text = 2131231357;
+    public static final int search_voice_btn = 2131231358;
+    public static final int select_dialog_listview = 2131231362;
+    public static final int shortcut = 2131231395;
+    public static final int spacer = 2131231408;
+    public static final int split_action_bar = 2131231414;
+    public static final int src_atop = 2131231419;
+    public static final int src_in = 2131231420;
+    public static final int src_over = 2131231421;
+    public static final int submenuarrow = 2131231439;
+    public static final int submit_area = 2131231440;
+    public static final int tabMode = 2131231458;
+    public static final int textSpacerNoButtons = 2131231476;
+    public static final int textSpacerNoTitle = 2131231477;
+    public static final int title = 2131231495;
+    public static final int titleDividerNoCustom = 2131231496;
+    public static final int title_template = 2131231497;
+    public static final int topPanel = 2131231507;
+    public static final int unchecked = 2131231561;
+    public static final int uniform = 2131231562;
+    public static final int up = 2131231564;
+    public static final int wrap_content = 2131231589;
+
+    private R$id() {
+    }
+}

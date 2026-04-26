@@ -1,0 +1,6 @@
+package androidx.lifecycle;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface j {
+    f1.b getDefaultViewModelCreationExtras();
+}

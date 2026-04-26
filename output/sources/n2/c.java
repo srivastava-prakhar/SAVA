@@ -1,0 +1,10 @@
+package n2;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface c {
+    void b(String str);
+
+    void e(v2.j... jVarArr);
+
+    boolean f();
+}

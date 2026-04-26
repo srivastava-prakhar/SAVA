@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@color/color_transparent"
+    android:insetLeft="24dp"
+    android:insetRight="24dp"
+    android:insetTop="36dp"
+    android:insetBottom="36dp"/>

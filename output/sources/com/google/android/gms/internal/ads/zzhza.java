@@ -1,0 +1,53 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes.dex */
+final class zzhza {
+    public static String zza(zzhvi zzhviVar) {
+        StringBuilder sb = new StringBuilder(zzhviVar.zzc());
+        for (int i9 = 0; i9 < zzhviVar.zzc(); i9++) {
+            byte bZza = zzhviVar.zza(i9);
+            if (bZza == 34) {
+                sb.append("\\\"");
+            } else if (bZza == 39) {
+                sb.append("\\'");
+            } else if (bZza != 92) {
+                switch (bZza) {
+                    case 7:
+                        sb.append("\\a");
+                        break;
+                    case 8:
+                        sb.append("\\b");
+                        break;
+                    case 9:
+                        sb.append("\\t");
+                        break;
+                    case 10:
+                        sb.append("\\n");
+                        break;
+                    case 11:
+                        sb.append("\\v");
+                        break;
+                    case 12:
+                        sb.append("\\f");
+                        break;
+                    case 13:
+                        sb.append("\\r");
+                        break;
+                    default:
+                        if (bZza < 32 || bZza > 126) {
+                            sb.append('\\');
+                            sb.append((char) (((bZza >>> 6) & 3) + 48));
+                            sb.append((char) (((bZza >>> 3) & 7) + 48));
+                            sb.append((char) ((bZza & 7) + 48));
+                        } else {
+                            sb.append((char) bZza);
+                        }
+                        break;
+                }
+            } else {
+                sb.append("\\\\");
+            }
+        }
+        return sb.toString();
+    }
+}

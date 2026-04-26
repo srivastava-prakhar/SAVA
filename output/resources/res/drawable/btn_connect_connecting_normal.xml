@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/color_connecting"/>
+    <corners android:radius="90dp"/>
+    <gradient
+        android:startColor="@color/color_connecting"
+        android:endColor="@color/color_connecting"
+        android:useLevel="false"
+        android:angle="270"
+        android:type="sweep"
+        android:gradientRadius="60"
+        android:centerColor="@color/color_connecting"/>
+</shape>

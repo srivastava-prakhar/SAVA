@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/fb_faq_root"
+    android:background="@color/color_save_default"
+    android:paddingBottom="@dimen/fb_margin_l_r"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/fb_desc_ts"
+        android:textColor="@color/color_fb_desc"
+        android:gravity="center_vertical"
+        android:background="#2d363c"
+        android:paddingLeft="@dimen/fb_margin_l_r"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/fb_input_size"
+        android:text="@string/menu_left_label_faq"
+        android:paddingStart="@dimen/fb_margin_l_r"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/fb_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:divider="@drawable/bg_divider_item"
+        android:showDividers="end|middle"
+        android:dividerPadding="@dimen/fb_margin_l_r"/>
+</LinearLayout>

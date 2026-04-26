@@ -1,0 +1,163 @@
+.class final Lcom/google/android/gms/internal/ads/zzfvu;
+.super Lq7/h;
+.source "SourceFile"
+
+# interfaces
+.implements Lv7/o;
+
+
+# instance fields
+.field synthetic zza:Ljava/lang/Object;
+
+.field final synthetic zzb:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lo7/e;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzfvu;->zzb:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x2
+
+    .line 4
+    invoke-direct {p0, p1, p2}, Lq7/h;-><init>(ILo7/e;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lo7/e;)Lo7/e;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzfvu;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzfvu;->zzb:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1, p2}, Lcom/google/android/gms/internal/ads/zzfvu;-><init>(Ljava/lang/String;Lo7/e;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iput-object p1, v0, Lcom/google/android/gms/internal/ads/zzfvu;->zza:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    return-object v0
+.end method
+
+.method public final bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzfvk;
+
+    .line 2
+    .line 3
+    check-cast p2, Lo7/e;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lcom/google/android/gms/internal/ads/zzfvu;->create(Ljava/lang/Object;Lo7/e;)Lo7/e;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzfvu;
+
+    .line 10
+    .line 11
+    sget-object p2, Ll7/i;->a:Ll7/i;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Lcom/google/android/gms/internal/ads/zzfvu;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-static {p1}, Lg5/b;->K(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Lcom/google/android/gms/internal/ads/zzfvu;->zza:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzfvk;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzhwo;->zzbp()Lcom/google/android/gms/internal/ads/zzhwi;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzfvi;
+
+    .line 13
+    .line 14
+    invoke-static {p1}, Lcom/google/android/gms/internal/ads/zzfvl;->zza(Lcom/google/android/gms/internal/ads/zzfvi;)Lcom/google/android/gms/internal/ads/zzfvm;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfvm;->zzb()Lcom/google/android/gms/internal/ads/zzhzs;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzfvu;->zzb:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1, v0, v1}, Lcom/google/android/gms/internal/ads/zzfvm;->zzd(Lcom/google/android/gms/internal/ads/zzhzs;Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfvm;->zza()Lcom/google/android/gms/internal/ads/zzfvk;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p1
+
+    .line 31
+    return-object p1
+.end method

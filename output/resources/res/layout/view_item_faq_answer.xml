@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/faq_item_answer_text_size"
+    android:textColor="@color/color_dash_base"
+    android:gravity="start"
+    android:id="@+id/faq_answer"
+    android:paddingLeft="?attr/actionBarSize"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:lineSpacingExtra="1dp"
+    android:paddingStart="?attr/actionBarSize"/>

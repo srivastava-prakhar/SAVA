@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="connected_btn_ts_15sp">21sp</dimen>
+    <dimen name="connected_info_ts_16">22sp</dimen>
+    <dimen name="vpn_status_more_label_size">18sp</dimen>
+</resources>

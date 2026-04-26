@@ -1,0 +1,8 @@
+package d1;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class g extends h {
+    public final String toString() {
+        return "Edge";
+    }
+}

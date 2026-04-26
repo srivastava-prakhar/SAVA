@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/app_view_layout"
+    android:background="@color/color_transparent"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/app_list_item_height_size">
+    <ImageView
+        android:id="@+id/app_icon"
+        android:padding="6dp"
+        android:layout_width="@dimen/app_list_item_icon_size"
+        android:layout_height="@dimen/app_list_item_icon_size"
+        android:layout_marginLeft="10dp"
+        android:src="@drawable/feature_unknown"
+        android:layout_marginStart="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="@dimen/app_list_item_text_size"
+        android:textColor="@color/color_native_bg_color"
+        android:ellipsize="end"
+        android:gravity="start|center_vertical"
+        android:id="@+id/app_name"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:maxLines="1"
+        app:layout_constraintEnd_toStartOf="@+id/app_switch"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@+id/app_icon"/>
+    <ImageView
+        android:layout_gravity="end|center_vertical"
+        android:id="@+id/app_switch"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:src="@drawable/img_notification_switch_on"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

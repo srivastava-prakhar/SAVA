@@ -1,0 +1,10 @@
+package com.signallab.library.ad;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class R$xml {
+    public static final int image_share_filepaths = 2131951617;
+    public static final int network_security_config = 2131951622;
+
+    private R$xml() {
+    }
+}

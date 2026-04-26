@@ -1,0 +1,14 @@
+{
+  "regex_patterns": [
+    {
+      "id": "custom_debug_secret",
+      "name": "Custom Hardcoded Secret",
+      "type": "Hardcoded Credentials",
+      "severity": "High",
+      "pattern": "(?i)(?:secret|password|token|apikey|client_secret|access_token)[\\s\\"'`:]*[=:-]*[\\s\\"'`]*[A-Za-z0-9_\\-]{8,}",
+      "description": "Custom pattern for additional hardcoded secrets.",
+      "recommendation": "Use a secure secret management mechanism instead of hardcoded values.",
+      "file_extensions": [".java", ".kt", ".xml", ".smali", ".properties"]
+    }
+  ]
+}
